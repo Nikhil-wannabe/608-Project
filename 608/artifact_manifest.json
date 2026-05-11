@@ -1,0 +1,230 @@
+{
+  "project": "EE608 Risk-Aware Robust SDN Traffic Engineering",
+  "student": "Nikhil Bramhandam",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2036
+    },
+    {
+      "path": "data/processed/candidate_paths.csv",
+      "bytes": 4857
+    },
+    {
+      "path": "data/processed/eval_capacity_scenarios.csv",
+      "bytes": 31466
+    },
+    {
+      "path": "data/processed/eval_traffic_scenarios.csv",
+      "bytes": 27452
+    },
+    {
+      "path": "data/processed/train_capacity_scenarios.csv",
+      "bytes": 91204
+    },
+    {
+      "path": "data/processed/train_traffic_scenarios.csv",
+      "bytes": 78362
+    },
+    {
+      "path": "data/raw/commodities.csv",
+      "bytes": 409
+    },
+    {
+      "path": "data/raw/links.csv",
+      "bytes": 743
+    },
+    {
+      "path": "data/raw/nodes.csv",
+      "bytes": 227
+    },
+    {
+      "path": "docs/dataset_card.md",
+      "bytes": 1689
+    },
+    {
+      "path": "docs/presentation_style_guide.md",
+      "bytes": 815
+    },
+    {
+      "path": "docs/sanity_check_report.md",
+      "bytes": 1664
+    },
+    {
+      "path": "docs/slide_content_20.md",
+      "bytes": 8465
+    },
+    {
+      "path": "docs/technical_report.md",
+      "bytes": 9530
+    },
+    {
+      "path": "figures/comparison_cvar90_overflow.png",
+      "bytes": 130769
+    },
+    {
+      "path": "figures/comparison_delay.png",
+      "bytes": 131858
+    },
+    {
+      "path": "figures/comparison_mean_max_utilization.png",
+      "bytes": 136025
+    },
+    {
+      "path": "figures/comparison_overload_rate.png",
+      "bytes": 127631
+    },
+    {
+      "path": "figures/heatmap_robust_cvar_utilization.png",
+      "bytes": 94503
+    },
+    {
+      "path": "figures/heatmap_shortest_path_utilization.png",
+      "bytes": 87823
+    },
+    {
+      "path": "figures/risk_frontier_cvar90_overflow.png",
+      "bytes": 97438
+    },
+    {
+      "path": "figures/risk_frontier_cvar90_overflow_delay.png",
+      "bytes": 90342
+    },
+    {
+      "path": "figures/topology_capacity_latency.png",
+      "bytes": 243734
+    },
+    {
+      "path": "figures/traffic_profile_train.png",
+      "bytes": 100601
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 66
+    },
+    {
+      "path": "results/edge_level_evaluation.csv",
+      "bytes": 531578
+    },
+    {
+      "path": "results/model_metadata.json",
+      "bytes": 987
+    },
+    {
+      "path": "results/risk_frontier.csv",
+      "bytes": 1314
+    },
+    {
+      "path": "results/routing_policy_ECMP-5Path.csv",
+      "bytes": 5106
+    },
+    {
+      "path": "results/routing_policy_GreedyMeanMinimax.csv",
+      "bytes": 4522
+    },
+    {
+      "path": "results/routing_policy_LatencyRiskSoftmax.csv",
+      "bytes": 6055
+    },
+    {
+      "path": "results/routing_policy_MeanDemand-LP.csv",
+      "bytes": 4633
+    },
+    {
+      "path": "results/routing_policy_OraclePerScenarioLP_by_scenario.csv",
+      "bytes": 260275
+    },
+    {
+      "path": "results/routing_policy_RobustCVaR-LP.csv",
+      "bytes": 4977
+    },
+    {
+      "path": "results/routing_policy_ShortestPath.csv",
+      "bytes": 5106
+    },
+    {
+      "path": "results/scenario_level_evaluation.csv",
+      "bytes": 63464
+    },
+    {
+      "path": "results/summary_metrics.csv",
+      "bytes": 1134
+    },
+    {
+      "path": "scripts/run_all.py",
+      "bytes": 222
+    },
+    {
+      "path": "src/robust_sdn_te/__init__.py",
+      "bytes": 0
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 158
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/config.cpython-313.pyc",
+      "bytes": 1015
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/data_generation.cpython-313.pyc",
+      "bytes": 4857
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/evaluation.cpython-313.pyc",
+      "bytes": 6368
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/optimization.cpython-313.pyc",
+      "bytes": 15315
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/paths.cpython-313.pyc",
+      "bytes": 3194
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/plotting.cpython-313.pyc",
+      "bytes": 6980
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/run_experiment.cpython-313.pyc",
+      "bytes": 10753
+    },
+    {
+      "path": "src/robust_sdn_te/__pycache__/topology.cpython-313.pyc",
+      "bytes": 5261
+    },
+    {
+      "path": "src/robust_sdn_te/config.py",
+      "bytes": 369
+    },
+    {
+      "path": "src/robust_sdn_te/data_generation.py",
+      "bytes": 3385
+    },
+    {
+      "path": "src/robust_sdn_te/evaluation.py",
+      "bytes": 4232
+    },
+    {
+      "path": "src/robust_sdn_te/optimization.py",
+      "bytes": 9966
+    },
+    {
+      "path": "src/robust_sdn_te/paths.py",
+      "bytes": 1516
+    },
+    {
+      "path": "src/robust_sdn_te/plotting.py",
+      "bytes": 3309
+    },
+    {
+      "path": "src/robust_sdn_te/run_experiment.py",
+      "bytes": 8918
+    },
+    {
+      "path": "src/robust_sdn_te/topology.py",
+      "bytes": 3822
+    }
+  ]
+}

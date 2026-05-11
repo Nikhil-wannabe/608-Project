@@ -1,0 +1,13 @@
+commodity_id,source,target,base_gbps,class_name,priority
+k01,NYC,LA,20.0,video,1.2
+k02,NJC,SF,18.0,ai-sync,1.4
+k03,DC,SEA,14.0,backup,0.8
+k04,MIA,CHI,13.0,enterprise,1.0
+k05,ATL,SF,15.0,analytics,1.0
+k06,DAL,NYC,17.0,transactional,1.5
+k07,SEA,MIA,12.0,bulk,0.7
+k08,LA,DC,16.0,interactive,1.3
+k09,SF,CHI,13.0,cache-fill,0.9
+k10,DEN,NJC,11.0,enterprise,1.1
+k11,MIA,SEA,10.0,backup,0.7
+k12,CHI,LA,16.0,video,1.2

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "seed": 608,
+    "k_paths": 5,
+    "train_scenarios": 140,
+    "eval_scenarios": 50,
+    "beta_cvar": 0.9,
+    "robust_rho": 2.0,
+    "overflow_weight": 6.0,
+    "delay_weight": 0.0009,
+    "theta_weight": 1.0,
+    "solver_method": "highs"
+  },
+  "mean_lp": {
+    "status": "0",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 7.881003725676444,
+    "scenarios": 1.0,
+    "variables": 83.0,
+    "constraints_ub": 41.0,
+    "constraints_eq": 12.0,
+    "beta_cvar": 0.9,
+    "rho": 0.0
+  },
+  "robust_lp": {
+    "status": "0",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective": 14.097795498187343,
+    "scenarios": 140.0,
+    "variables": 3141.0,
+    "constraints_ub": 5740.0,
+    "constraints_eq": 12.0,
+    "beta_cvar": 0.9,
+    "rho": 2.0
+  },
+  "artifact_note": "All evaluation metrics are computed out-of-sample on eval scenarios generated with a different seed."
+}

@@ -1,0 +1,12 @@
+node,x,y,region
+NYC,0.92,0.74,east
+NJC,0.84,0.66,east
+DC,0.76,0.5,east
+ATL,0.66,0.28,south
+MIA,0.82,0.07,south
+CHI,0.52,0.63,central
+DAL,0.44,0.3,central
+DEN,0.32,0.53,west
+SEA,0.12,0.82,west
+SF,0.1,0.55,west
+LA,0.14,0.25,west
